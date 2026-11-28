@@ -4,46 +4,45 @@ version: "v0.4"
 project:
   name: "Exact Girths of Lazebnik-Ustimenko Graphs D(k, q): Girth 14 for All |F| >= 4, Independent Proof of the Binary Girth Law, and Ternary Girths"
   description: >-
-    Unconditional Lean 4 + Mathlib formalization (208 audited declarations, zero
-    sorry, zero native_decide, standard axioms only) covering three families of
-    exact girth theorems for the Lazebnik-Ustimenko algebraically defined
-    bipartite graphs D(k, F), formalizing results of the companion paper,
-    among them a second proof of an earlier binary theorem:
-    (1) Theorem 5(b) of the companion paper: exact girth D(9, F) = girth D(10, F) = 14 for every
-    finite field F with |F| >= 4 in both the working (DS28 Section 6.1) and
-    original minus-sign representations, closing characteristics 2 and 3
+    Unconditional Lean 4 + Mathlib formalization (208 audited declarations,
+    zero sorry, zero native_decide, standard axioms only) covering three
+    families of exact girth theorems for the Lazebnik-Ustimenko algebraically
+    defined bipartite graphs D(k, F), formalizing results of the companion
+    paper, among them a second proof of an earlier binary theorem: (1) Theorem
+    5(b) of the companion paper: exact girth D(9, F) = girth D(10, F) = 14 for
+    every finite field F with |F| >= 4 in both the working (DS28 Section 6.1)
+    and original minus-sign representations, closing characteristics 2 and 3
     (q = 2^m >= 4 and q = 3^m >= 9, left open by Pikuta 2008), closing the
     empty DS28 Table 7 cells (9, 27), (10, 27), (9, 32), (10, 32), and proving
-    at least two admissible cycle parameters exist whenever |F| >= 4;
-    (2) Independent Lean 4 proof of the earlier complete binary girth law of
-    Cheng, Chen, and Tang (2014) (quoted in Xu, Cheng, and Tang 2023, Example 1):
-    girth D(k, 2) = 2^s for every s >= 3 and every k >= 2 with
-    2^(s-1) - 4 < k <= 2^s - 4 in both sign models, proved independently via an
-    affine unipotent 4-step operator T4(p) = (I + N)p + b over ZMod 2, and
-    applied (D2_girth_gt_16_of_ge_13) to prove girth D(k, 2) >= 32 with no
-    16-cycle for every k >= 13, refuting the conflicting printed claim
-    D(k, 2) ~= 2^(k-3) C_16 (k >= 5) in Lazebnik-Sun-Wang (2017) and
-    Lazebnik-Wang DS28 (2026); and
-    (3) Kernel-verified exact ternary girths D(k, 3) (Theorem 11(a) of the
-    companion paper) including
-    k = 15, 16 (girth 20), k = 47, 48 (52), k = 55, 56 (60), k = 79, 80 (84),
-    k = 99 (104), and k = 103, 104 (108), together with the unconditional
-    tightening 56 <= girth D(52, 3) <= 60. Companion manuscript and verification
-    archive: https://mathdiscoveries.org/results/lazebnik-ustimenko. Coverage
-    by this package's Palomar comparison, against the 5 main results the
-    companion paper counts: 1 is compared in Lean in full (20%; the binary
-    girth law, Proposition 13) and 2 in part (Theorem 5(b), girth 14 in
-    dimensions 9 and 10, for every finite field with at least 4 elements but
-    not for infinite fields; Theorem 11(a), 11 of the 27 exact ternary girths,
-    plus 56 <= girth D(52, 3) <= 60); the universal lower bound (Theorem
-    5(a)) and the other 16 ternary girths are proved in this package's Lean
-    library but not compared; the ternary table through k = 50 (Theorem
-    11(b)) combines Lean upper bounds with external search lower bounds and is
-    not compared. Theorems 7 and 9 and Proposition 10 of the paper, outside
-    its count of five, are not proved in this package (it has only Theorem
-    9's inputs from Theorem 5(b) and Proposition 13); Theorem 5(c), also
-    outside the count, is in the library only as bridges that take the cited
-    lifting theorems as hypotheses.
+    at least two admissible cycle parameters exist whenever |F| >= 4; (2)
+    Independent Lean 4 proof of the earlier complete binary girth law of
+    Cheng, Chen, and Tang (2014) (quoted in Xu, Cheng, and Tang 2023, Example
+    1): girth D(k, 2) = 2^s for every s >= 3 and every k >= 2 with 2^(s-1) - 4
+    < k <= 2^s - 4 in both sign models, proved independently via an affine
+    unipotent 4-step operator T4(p) = (I + N)p + b over ZMod 2, and applied
+    (D2_girth_gt_16_of_ge_13) to prove girth D(k, 2) >= 32 with no 16-cycle
+    for every k >= 13, refuting the conflicting printed claim D(k, 2) ~=
+    2^(k-3) C_16 (k >= 5) in Lazebnik-Sun-Wang (2017) and Lazebnik-Wang DS28
+    (2026); and (3) Kernel-verified exact ternary girths D(k, 3) (Theorem
+    11(a) of the companion paper) including k = 15, 16 (girth 20), k = 47, 48
+    (52), k = 55, 56 (60), k = 79, 80 (84), k = 99 (104), and k = 103, 104
+    (108), together with the unconditional tightening 56 <= girth D(52, 3) <=
+    60. Companion manuscript and verification archive:
+    https://mathdiscoveries.org/results/lazebnik-ustimenko. Coverage by this
+    package's Palomar comparison, against the 8 main results the companion
+    paper counts: 1 is compared in Lean in full (the binary girth law,
+    Proposition 13) and 2 in part (Theorem 5(b), girth 14 in dimensions 9 and
+    10, for every finite field with at least 4 elements but not for infinite
+    fields; Theorem 11(a), 11 of the 27 exact ternary girths, plus 56 <= girth
+    D(52, 3) <= 60); the universal lower bound (Theorem 5(a)) and the other 16
+    ternary girths are proved in this package's Lean library but not compared;
+    the ternary table through k = 50 (Theorem 11(b)) combines Lean upper
+    bounds with external search lower bounds and is not compared. Theorems 7
+    and 9 and Proposition 10, the paper's 3 main results proved in writing,
+    are not proved in this package (it has only Theorem 9's inputs from
+    Theorem 5(b) and Proposition 13); Theorem 5(c), outside the count of 8, is
+    in the library only as bridges that take the cited lifting theorems as
+    hypotheses.
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -64,20 +63,21 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      The companion paper (Draft 3). It states and proves in writing every
-      compared statement of this package, and the Lean work formalizes them;
-      the formalization presents no result that the paper does not. Compared
-      statements come from Theorem 5(b) (girth 14 for D(9, q) and D(10, q) for
-      all q >= 4, the four DS28 Table 7 cells, the admissible-parameter
-      count), Proposition 13 and the remark after Table 2 (the binary girth
-      law and the absence of 16-cycles for k >= 13) and Theorem 11(a)
-      (ternary girths). Prior results proved here a second time: the binary
-      girth law of Cheng, Chen, and Tang (2014) and the characteristic p > 3
-      case of Pikuta (2008), both listed below. The paper's fifth main result
-      (the ternary table through k = 50) uses external search lower bounds
-      and is not in this package. AI research agents built and directed by
-      Tyler B. Hughes generated and checked this work. No human mathematician
-      has yet refereed the proof.
+      The companion paper (Draft 4, edition 2026-11-28-v4). It states and
+      proves in writing every compared statement of this package, and the Lean
+      work formalizes them; the formalization presents no result that the
+      paper does not. Compared statements come from Theorem 5(b) (girth 14 for
+      D(9, q) and D(10, q) for all q >= 4, the four DS28 Table 7 cells, the
+      admissible-parameter count), Proposition 13 and the remark after Table 2
+      (the binary girth law and the absence of 16-cycles for k >= 13) and
+      Theorem 11(a) (ternary girths). Prior results proved here a second time:
+      the binary girth law of Cheng, Chen, and Tang (2014) and the
+      characteristic p > 3 case of Pikuta (2008), both listed below. The
+      ternary table through k = 50, one of the paper's 8 main results, uses
+      external search lower bounds and is not in this package; nor are the 3
+      main results it proves in writing (Theorems 7 and 9, Proposition 10). AI
+      research agents built and directed by Tyler B. Hughes generated and
+      checked this work. No human mathematician has yet refereed the proof.
   - title: "On the girth of the bipartite graph D(k, q)"
     authors:
       - "Xiaoyan Cheng"
@@ -177,26 +177,27 @@ status:
   scope: >-
     Unconditional Lean 4 + Mathlib proof (208 audited declarations in
     LazebnikUstimenko, zero sorry, zero native_decide, standard axioms only)
-    covering in its library 4 of the 5 main results the companion manuscript
+    covering in its library 4 of the 8 main results the companion manuscript
     counts (the Palomar comparison covers 1 in full and 2 in part; see
-    project.description): (1) the
-    companion paper's proof of exact girth 14 for D(9, F) and D(10, F) over every finite field
-    with |F| >= 4 in both sign models (including direct GaloisField p n
-    instantiation, DS28 Table 7 cells (9, 27), (10, 27), (9, 32), (10, 32), and
-    >= 2 admissible parameters); (2) independent Lean 4 kernel proof of the
-    earlier complete binary girth law girth D(k, 2) = 2^s of Cheng, Chen, and
-    Tang (2014) (quoted in Xu-Cheng-Tang 2023, Example 1) for all s >= 3 and
-    2^(s-1) - 4 < k <= 2^s - 4 in both sign models via an affine unipotent
-    4-step operator, together with its corollary refuting the LSW (2017) / DS28
-    (2026) 16-cycle claim for all k >= 13; and (3) unconditional
-    kernel-verified exact ternary girths D(k, 3) at 27 dimensions (highlights at
-    k = 15, 16, 47, 48, 55, 56, 79, 80, 99, 103, 104) plus 56 <= girth D(52, 3)
-    <= 60. The 5th result in the companion manuscript (complete ternary girth
-    table for all k <= 50) combines Lean-certified upper-bound cycles with
-    external exhaustive C BFS lower bounds on 17 non-tight dimensions; those
-    conditional BFS-bridge theorems remain in
-    LazebnikUstimenko/CascadeAndDk3.lean and are omitted from the compared
-    unconditional Challenge.lean statements.
+    project.description): (1) the companion paper's proof of exact girth 14
+    for D(9, F) and D(10, F) over every finite field with |F| >= 4 in both
+    sign models (including direct GaloisField p n instantiation, DS28 Table 7
+    cells (9, 27), (10, 27), (9, 32), (10, 32), and >= 2 admissible
+    parameters); (2) independent Lean 4 kernel proof of the earlier complete
+    binary girth law girth D(k, 2) = 2^s of Cheng, Chen, and Tang (2014)
+    (quoted in Xu-Cheng-Tang 2023, Example 1) for all s >= 3 and 2^(s-1) - 4 <
+    k <= 2^s - 4 in both sign models via an affine unipotent 4-step operator,
+    together with its corollary refuting the LSW (2017) / DS28 (2026) 16-cycle
+    claim for all k >= 13; and (3) unconditional kernel-verified exact ternary
+    girths D(k, 3) at 27 dimensions (highlights at k = 15, 16, 47, 48, 55, 56,
+    79, 80, 99, 103, 104) plus 56 <= girth D(52, 3) <= 60. A fifth main result
+    of the companion manuscript (complete ternary girth table for all k <= 50)
+    combines Lean-certified upper-bound cycles with external exhaustive C BFS
+    lower bounds on 17 non-tight dimensions; those conditional BFS-bridge
+    theorems remain in LazebnikUstimenko/CascadeAndDk3.lean and are omitted
+    from the compared unconditional Challenge.lean statements. The other 3
+    main results (Theorems 7 and 9, Proposition 10) are proved in writing in
+    the companion paper and are not in this library.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -224,19 +225,20 @@ automation:
 
 fidelity:
   divergences: >-
-    The companion manuscript (Draft 3) counts 5 main results. This package's
-    Lean library proves 4 of those 5 (3 results of the companion paper plus
-    that paper's second proof of the earlier binary girth law of Cheng, Chen,
-    and Tang 2014) unconditionally inside Lean 4 + Mathlib, and the Palomar
-    comparison covers 1 of them in full and 2 in part with exact statement
-    fidelity for what it compares. The
-    5th result (the complete ternary D(k, 3) girth table for all k <= 50)
-    combines Lean-verified cycle upper bounds with external exhaustive C BFS
-    lower bounds on 17 non-tight dimensions (k in {27..30, 33..34, 36..46});
-    those conditional BFS-bridge theorems are omitted from Challenge.lean, while
-    all 27 unconditional tight ternary girths (including k = 15, 16, 47, 48, 55,
-    56, 79, 80, 99, 103, 104) and 56 <= girth D(52, 3) <= 60 stand purely inside
-    the Lean kernel.
+    The companion manuscript (Draft 4, edition 2026-11-28-v4) counts 8 main
+    results. This package's Lean library proves 4 of those 8 (3 results of the
+    companion paper plus that paper's second proof of the earlier binary girth
+    law of Cheng, Chen, and Tang 2014) unconditionally inside Lean 4 +
+    Mathlib, and the Palomar comparison covers 1 of them in full and 2 in part
+    with exact statement fidelity for what it compares. A fifth (the complete
+    ternary D(k, 3) girth table for all k <= 50) combines Lean-verified cycle
+    upper bounds with external exhaustive C BFS lower bounds on 17 non-tight
+    dimensions (k in {27..30, 33..34, 36..46}); those conditional BFS-bridge
+    theorems are omitted from Challenge.lean, while all 27 unconditional tight
+    ternary girths (including k = 15, 16, 47, 48, 55, 56, 79, 80, 99, 103,
+    104) and 56 <= girth D(52, 3) <= 60 stand purely inside the Lean kernel.
+    The other 3 main results (Theorems 7 and 9, Proposition 10) are proved in
+    writing in the companion paper and are not in this package.
 
 review:
   status: agent-reviewed
