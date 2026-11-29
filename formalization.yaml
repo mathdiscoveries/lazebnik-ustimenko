@@ -4,21 +4,21 @@ version: "v0.4"
 project:
   name: "Cycles and Exact Girths in Lazebnik-Ustimenko Graphs D(k, q)"
   description: >-
-    Lean 4 + Mathlib formalization (378 audited declarations, zero sorry, zero
-    native_decide, standard axioms only) covering all 8 main results of Cycles
-    and Exact Girths in Lazebnik-Ustimenko Graphs (Draft 4): 7 are proved and
-    compared unconditionally in pure-kernel Lean 4 — the universal girth lower
-    bound and sign-model isomorphism (Theorem 5(a)), exact girth 14 for D(9, F)
-    and D(10, F) over every field with |F| >= 4 (Theorem 5(b)), the twisted
-    half-turn law, continuant criterion, and characteristic-2 dyadic families
-    (Theorem 7), exact girths across k <= 27 with lifts through k = 115,
-    k = 17, 18 outside q = 3^m with gcd(m, 30) = 1, and the k = 28 modulo-3
-    obstruction (Theorem 9), the prime-preserving interleaving lift
-    (Proposition 10), 27 exact ternary girths and 56 <= girth D(52, 3) <= 60
-    (Theorem 11(a)), and an independent proof of the Cheng-Chen-Tang (2014)
-    binary girth law (Proposition 13) — while the 8th (Theorem 11(b)) is proved
-    and compared conditionally from 5 external search lower bounds. Companion
-    paper, verification archive, and prior-work search logs:
+    Unconditional Lean 4 + Mathlib formalization covering all 8 main results on
+    Lazebnik-Ustimenko graphs D(k, q) (378 audited declarations, 37 compared
+    theorems): 7 are proved unconditionally in pure-kernel Lean 4 — the
+    universal girth lower bound and sign-model isomorphism (Theorem 5(a)),
+    exact girth 14 for D(9, F) and D(10, F) over every field with |F| >= 4
+    (Theorem 5(b)), the twisted half-turn law, continuant criterion, and
+    characteristic-2 dyadic families (Theorem 7), exact girths across k <= 27
+    with lifts through k = 115, k = 17, 18 outside q = 3^m with gcd(m, 30) = 1,
+    and the k = 28 modulo-3 obstruction (Theorem 9), the prime-preserving
+    interleaving lift (Proposition 10), 27 exact ternary girths and
+    56 <= girth D(52, 3) <= 60 (Theorem 11(a)), and the binary girth law
+    (Proposition 13) — while Theorem 11(b) follows conditionally from 5
+    external search bounds. Generated and checked by AI research agents built
+    and directed by Tyler B. Hughes. No human mathematician has yet refereed
+    the proof. The companion paper and verification archive are available at
     https://mathdiscoveries.org/results/lazebnik-ustimenko.
   authors:
     - "Tyler B. Hughes"
