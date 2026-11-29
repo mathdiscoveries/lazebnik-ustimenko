@@ -10,7 +10,7 @@ Companion paper, interactive Proof Blueprint, and verification archive:
 ## Compared Theorems (`Challenge.lean` / `Solution.lean`, 38 declarations)
 
 ### Theorem 5(a) — Universal Lower Bound and Sign-Model Equivalence
-Independently proves the girth lower bound of Lazebnik and Ustimenko (*Discrete Appl. Math.* **60** (1995), 275–284, Theorem 3.3) over arbitrary integral domains by adapting the auxiliary-graph argument of Taranchuk (*Discrete Math.* **347** (2024), 113705):
+Independently proves the girth lower bound of Lazebnik and Ustimenko (*Discrete Appl. Math.* **60** (1995), 275–284, Theorem 3.3) over arbitrary integral domains by adapting the auxiliary-graph argument of Taranchuk (*Discrete Math.* **347** (2024), 113705), and independently proves the `a_i = ±1` coordinate sign-flip isomorphism of Lazebnik, Sun, and Wang (*Lect. Notes Semin. Interdiscip. Mat.* **14** (2017), Section 6.1, Proposition 2, restated as DS28 Proposition 38) over every commutative ring:
 - `D_girthAtLeast_LU`, `D_odd_girth_lower_bound`, `D_even_girth_lower_bound` — `girth D(m, F) ≥ m + 5` (odd `m`) and `m + 4` (even `m`) in both sign models over every integral domain.
 - `plAdj_iff_plAdjOrig_signFlip`, `DGraph_iso_DGraphOrig_nonempty` — explicit coordinate sign-flip equivalence and graph isomorphism `DGraph k F ≃g DGraphOrig k F`.
 
@@ -25,7 +25,7 @@ Independently covers Pikuta (2008, Theorem 2.2) with Xu–Cheng–Tang (2023, Th
 
 ### Proposition 10 — Prime-Preserving `α = -1` Interleaving Lift and Positive Interleaving Lift
 - `prop_8w_lift` — lifts any periodic continuant witness `g` of `D(4w - 2, R)` to exact girth `8w + 4` in `D(8w - 1, R)` and `D(8w, R)` with entries in `{±1} ∪ {±g_j}`.
-- `prop10_positive_interleave_lift` — general positive interleaving lift (`interleavePos`): over every nontrivial commutative ring `R`, lifts any zero-edge circuit of `D(2s, R)` (`s ≥ 1`) to `D(4s + 3, R)`, and in characteristic `2` (`2s = 4w`) also to `D(8w + 4, R)`.
+- `prop10_positive_interleave_lift` — general positive interleaving lift (`interleavePos`): over every nontrivial commutative ring `R`, lifts any zero-edge circuit of `D(2s, R)` (`s ≥ 1`) to `D(4s + 3, R)`, and in characteristic `2` (`2s = 4w`) also to `D(8w + 4, R)` (independently proving the circuit-level lifts of Xu–Cheng–Tang 2023 *Finite Fields Appl.* Theorem 2(2), Theorem 2(4), and Corollary 1).
 - `prop10_three_smooth_lifts` — concrete `3`-smooth lift corollary at `k ∈ {31, 32, 39, 40, 47, 48, 55, 56, 67, 83, 99, 115}` for all integral domains with `2 ≠ 0, 3 ≠ 0` (independently covering `(55, 29), (56, 29), (83, 43)` of Zhang–Cheng–Tang–Xu 2026, Theorem 3).
 
 ### Theorem 9 — Conjecture 46 at 11 Dimensions `k ≤ 27`, Lifts Through `115`, `k = 17, 18`, and `k = 28`
@@ -35,7 +35,7 @@ Independently covers Pikuta (2008, Theorem 2.2) with Xu–Cheng–Tang (2023, Th
 
 ### Theorem 11(a) & Conditional Theorem 11(b) — Ternary Girths `D(k, 3)`
 - `D3_exact_girths_highlights` — exact ternary girths at newly settled/sharpened dimensions `47, 48 (52)`, `55, 56 (60)`, `79, 80 (84)`, `99 (104)`, alongside independent proofs of earlier literature entries `15, 16 (20)` (DS28 Table 4 / Xu–Cheng–Tang 2023) and `103, 104 (108)` (specialization of Cheng–Chen–Tang 2016, Theorem 1).
-- `D3_exact_girths_remaining` — remaining 16 exact ternary girths (`k = 2, 3, 7, 8, 13, 14, 19, 23, 24, 31, 32, 35, 49, 50, 51, 67`, most previously tabulated or specializations of Cheng–Chen–Tang 2014 Theorem 2 and 2016 Theorem 1), completing all 27/27 exact ternary girths of Theorem 11(a).
+- `D3_exact_girths_remaining` — remaining 16 exact ternary girths (`k = 2, 3, 7, 8, 13, 14, 19, 23, 24, 31, 32, 35, 49, 50, 51, 67`, all previously tabulated in Xu–Cheng–Tang 2023 Table 1 via DS28 Table 4, including specializations of Cheng–Chen–Tang 2014 Theorem 2 and 2016 Theorem 1), completing all 27/27 exact ternary girths of Theorem 11(a).
 - `D3_upper_bounds_30_34_39_42`, `D3_k52_bounds_56_60` — kernel-checked ternary upper bounds at `k = 30, 34, 39, 42` and `56 ≤ girth D(52, 3) ≤ 60`.
 - `R19_4_2_exact_table_from_bfs` (**CONDITIONAL**) — Theorem 11(b): takes the 5 atomic external exhaustive-search lower bounds (`R19_4_2_BFSLowerBounds` at `k = 27, 33, 36, 40, 43`) as explicit hypotheses and derives exact girths for all 19 dimensions in `k ∈ {27..30, 33..34, 36..48}`.
 
