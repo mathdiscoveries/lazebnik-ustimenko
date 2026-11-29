@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import LazebnikUstimenko
@@ -6,7 +11,7 @@ public import LazebnikUstimenko
 # Axiom Verification Audit for `LazebnikUstimenko`
 
 Prints the Lean 4 kernel axioms used by every single public `theorem` and `lemma` in
-`LazebnikUstimenko` (208/208 = 100% coverage across all 5 modules). A clean audit must show ONLY
+`LazebnikUstimenko` (378/378 = 100% coverage across all 7 modules). A clean audit must show ONLY
 Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`) — NEVER `sorryAx`,
 `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom.
 -/
@@ -228,3 +233,177 @@ Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`) — NEVER `
 #print axioms LazebnikUstimenko.D3_k103_k104_exact_108
 #print axioms LazebnikUstimenko.cascade_D3_115_exact_120
 #print axioms LazebnikUstimenko.cascade_D3_52_ray
+
+-- Continuant.lean (89 public declarations)
+#print axioms LazebnikUstimenko.mat2_mul_apply
+#print axioms LazebnikUstimenko.Umat_00
+#print axioms LazebnikUstimenko.Umat_01
+#print axioms LazebnikUstimenko.Umat_10
+#print axioms LazebnikUstimenko.Umat_11
+#print axioms LazebnikUstimenko.rho_zero
+#print axioms LazebnikUstimenko.rho_map
+#print axioms LazebnikUstimenko.rho_eq_zero_of_lt
+#print axioms LazebnikUstimenko.rho_half_even
+#print axioms LazebnikUstimenko.contPoly_coeff
+#print axioms LazebnikUstimenko.contPoly_map
+#print axioms LazebnikUstimenko.continuantMat_append
+#print axioms LazebnikUstimenko.Umat_det
+#print axioms LazebnikUstimenko.continuantMat_det
+#print axioms LazebnikUstimenko.continuantMat_entries
+#print axioms LazebnikUstimenko.continuantMat_00
+#print axioms LazebnikUstimenko.continuantMat_01
+#print axioms LazebnikUstimenko.continuantMat_10
+#print axioms LazebnikUstimenko.continuantMat_11
+#print axioms LazebnikUstimenko.contPoly_append_singleton
+#print axioms LazebnikUstimenko.rho_append_singleton_succ
+#print axioms LazebnikUstimenko.rhoZ_append_singleton
+#print axioms LazebnikUstimenko.rhoZ_ofNat
+#print axioms LazebnikUstimenko.rhoZ_neg
+#print axioms LazebnikUstimenko.rho_cons_cons
+#print axioms LazebnikUstimenko.scaleAlt_length
+#print axioms LazebnikUstimenko.scaleAlt_cons
+#print axioms LazebnikUstimenko.scaleAlt_dropLast
+#print axioms LazebnikUstimenko.scaleAlt_tail
+#print axioms LazebnikUstimenko.scaleAlt_append_even
+#print axioms LazebnikUstimenko.scaleAlt_append_odd
+#print axioms LazebnikUstimenko.rho_scaleAlt
+#print axioms LazebnikUstimenko.rho_scaleAlt_inv_even
+#print axioms LazebnikUstimenko.rho_scaleAlt_inv_odd
+#print axioms LazebnikUstimenko.stepLineInfR_eq_stepLine
+#print axioms LazebnikUstimenko.stepPointInfR_eq_stepPoint
+#print axioms LazebnikUstimenko.closedNBWalk_of_zeroEdgeCircuit
+#print axioms LazebnikUstimenko.walkPairInf_eq_rhoZ
+#print axioms LazebnikUstimenko.zeroEdgeCircuit_iff_rhoZ
+#print axioms LazebnikUstimenko.zeroEdgeCircuit_4s_plus_1_iff_4s_plus_2
+#print axioms LazebnikUstimenko.mat2_cayley_hamilton
+#print axioms LazebnikUstimenko.zeroEdgeCircuit_periodic_of_trace
+#print axioms LazebnikUstimenko.subList_length
+#print axioms LazebnikUstimenko.subList_cons_left
+#print axioms LazebnikUstimenko.subList_append_right
+#print axioms LazebnikUstimenko.subList_append_right_succ
+#print axioms LazebnikUstimenko.subList_dropLast
+#print axioms LazebnikUstimenko.rho_cancel_left
+#print axioms LazebnikUstimenko.rho_cancel_right
+#print axioms LazebnikUstimenko.rho_one_adj_shift
+#print axioms LazebnikUstimenko.box_propagation_rho1
+#print axioms LazebnikUstimenko.zeroEdgeCircuit_scaleAlt_iff
+#print axioms LazebnikUstimenko.trace_scaleAlt_iff
+#print axioms LazebnikUstimenko.half_turn_criterion
+#print axioms LazebnikUstimenko.half_turn_law_and_rescale
+#print axioms LazebnikUstimenko.exact_girth_of_periodic_continuant
+#print axioms LazebnikUstimenko.continuantMat_antiperiodic
+#print axioms LazebnikUstimenko.zeroEdgeCircuit_antiperiodic
+#print axioms LazebnikUstimenko.exact_girth_of_antiperiodic_continuant
+#print axioms LazebnikUstimenko.interleaveLift_eq_interleavePos_scaleAlt
+#print axioms LazebnikUstimenko.interleavePos_length
+#print axioms LazebnikUstimenko.interleaveLift_length
+#print axioms LazebnikUstimenko.mem_interleavePos
+#print axioms LazebnikUstimenko.mem_interleaveLift
+#print axioms LazebnikUstimenko.substNegSq_add
+#print axioms LazebnikUstimenko.substNegSq_mul
+#print axioms LazebnikUstimenko.substNegSq_C
+#print axioms LazebnikUstimenko.substNegSq_X
+#print axioms LazebnikUstimenko.substNegSq_one
+#print axioms LazebnikUstimenko.substNegSq_zero
+#print axioms LazebnikUstimenko.substNegSq_coeff_even
+#print axioms LazebnikUstimenko.substNegSq_coeff_odd
+#print axioms LazebnikUstimenko.continuantMat_interleavePos
+#print axioms LazebnikUstimenko.rho_interleavePos_all
+#print axioms LazebnikUstimenko.zeroEdgeCircuit_interleavePos_4s_plus_3
+#print axioms LazebnikUstimenko.zeroEdgeCircuit_interleavePos_char2_8w_plus_4
+#print axioms LazebnikUstimenko.prop_8w_lift
+#print axioms LazebnikUstimenko.mat2_pow_two_sub_one_char2
+#print axioms LazebnikUstimenko.continuantMat_replicate
+#print axioms LazebnikUstimenko.continuantMat_flatten_replicate
+#print axioms LazebnikUstimenko.gChar2Fam1_length
+#print axioms LazebnikUstimenko.gChar2Fam2_length
+#print axioms LazebnikUstimenko.gChar2Fam1_prod
+#print axioms LazebnikUstimenko.gChar2Fam2_prod
+#print axioms LazebnikUstimenko.char2_fam1_trace
+#print axioms LazebnikUstimenko.char2_fam2_trace
+#print axioms LazebnikUstimenko.char2_dyadic_cascade_of_periodic
+#print axioms LazebnikUstimenko.thm7b_char2_families_dyadic
+#print axioms LazebnikUstimenko.thm7b_char2_families_finite
+
+-- WitnessesAndK28.lean (81 public declarations)
+#print axioms LazebnikUstimenko.continuantMat_trace_iff_rho
+#print axioms LazebnikUstimenko.continuantMat_diff_iff_rho
+#print axioms LazebnikUstimenko.continuantMat_trace_map
+#print axioms LazebnikUstimenko.continuantMat_diff_map
+#print axioms LazebnikUstimenko.eval_rhoOp
+#print axioms LazebnikUstimenko.zmod_cast_add
+#print axioms LazebnikUstimenko.zmod_cast_neg
+#print axioms LazebnikUstimenko.zmod_cast_mul
+#print axioms LazebnikUstimenko.pzEval_add
+#print axioms LazebnikUstimenko.pzEval_neg
+#print axioms LazebnikUstimenko.pzEval_sub
+#print axioms LazebnikUstimenko.pzEval_map_mul
+#print axioms LazebnikUstimenko.pzEval_mul
+#print axioms LazebnikUstimenko.pzEval_eq_zero_of_isZero
+#print axioms LazebnikUstimenko.trace_of_checkPolyPer
+#print axioms LazebnikUstimenko.diff_of_checkPolyAnti
+#print axioms LazebnikUstimenko.trace_of_checkIntPer
+#print axioms LazebnikUstimenko.diff_of_checkIntAnti
+#print axioms LazebnikUstimenko.witZ_k12_diff
+#print axioms LazebnikUstimenko.witZ_k14_trace
+#print axioms LazebnikUstimenko.witZ_k18_trace
+#print axioms LazebnikUstimenko.witZ_k20_diff
+#print axioms LazebnikUstimenko.witZ_k22_trace
+#print axioms LazebnikUstimenko.witZ_k26_trace
+#print axioms LazebnikUstimenko.witF2_k12_chk
+#print axioms LazebnikUstimenko.witF2_k14_chk
+#print axioms LazebnikUstimenko.witF2_k18_chk
+#print axioms LazebnikUstimenko.witF2_k20_chk
+#print axioms LazebnikUstimenko.witF2_k22_chk
+#print axioms LazebnikUstimenko.witF2_k26_chk
+#print axioms LazebnikUstimenko.witF3_k12_chk
+#print axioms LazebnikUstimenko.witF3_k14_chk
+#print axioms LazebnikUstimenko.witF3_k20_chk
+#print axioms LazebnikUstimenko.witF3_k22_chk
+#print axioms LazebnikUstimenko.witF3_k26_chk
+#print axioms LazebnikUstimenko.int_cast_ne_zero_of_three_smooth
+#print axioms LazebnikUstimenko.pz2_eval_ne_zero
+#print axioms LazebnikUstimenko.pz3_eval_ne_zero
+#print axioms LazebnikUstimenko.exists_base_circuits_of_char_cases
+#print axioms LazebnikUstimenko.exact_girth_pair_and_lift_even
+#print axioms LazebnikUstimenko.exact_girth_periodic_and_two_lifts
+#print axioms LazebnikUstimenko.thm9a_all_q_ge_4
+#print axioms LazebnikUstimenko.thm9a_infinite
+#print axioms LazebnikUstimenko.prop10_three_smooth_lifts
+#print axioms LazebnikUstimenko.f9Eval_add
+#print axioms LazebnikUstimenko.f9Eval_mul
+#print axioms LazebnikUstimenko.witF9_k18_chk
+#print axioms LazebnikUstimenko.f27Eval_add
+#print axioms LazebnikUstimenko.f27Eval_mul
+#print axioms LazebnikUstimenko.witF27_k18_chk
+#print axioms LazebnikUstimenko.cyc11Eval_add
+#print axioms LazebnikUstimenko.cyc11Eval_shift1
+#print axioms LazebnikUstimenko.cyc11Eval_shift
+#print axioms LazebnikUstimenko.cyc11Eval_eq_zero_of_isConst
+#print axioms LazebnikUstimenko.eval_rhoCyc11
+#print axioms LazebnikUstimenko.witCyc11_k18_chk
+#print axioms LazebnikUstimenko.thm9b_k17_k18_regimes
+#print axioms LazebnikUstimenko.thm9b_k17_k18_except_gcd_30
+#print axioms LazebnikUstimenko.thm9c_D28_binary
+#print axioms LazebnikUstimenko.matZ3OfList_sound
+#print axioms LazebnikUstimenko.fastBuild_append
+#print axioms LazebnikUstimenko.fastBuild_reverse
+#print axioms LazebnikUstimenko.checkAllRight_sound
+#print axioms LazebnikUstimenko.checkAllLeft_sound
+#print axioms LazebnikUstimenko.k28_mod3_chunk_0
+#print axioms LazebnikUstimenko.k28_mod3_chunk_1
+#print axioms LazebnikUstimenko.k28_mod3_chunk_2
+#print axioms LazebnikUstimenko.k28_mod3_chunk_3
+#print axioms LazebnikUstimenko.k28_mod3_chunk_4
+#print axioms LazebnikUstimenko.k28_mod3_chunk_5
+#print axioms LazebnikUstimenko.k28_mod3_chunk_6
+#print axioms LazebnikUstimenko.k28_mod3_chunk_7
+#print axioms LazebnikUstimenko.fastOfBools_all_fail
+#print axioms LazebnikUstimenko.fastOfBools_toZ3
+#print axioms LazebnikUstimenko.matZ3OfList_deg_zero_entries
+#print axioms LazebnikUstimenko.diffCoeffAt_eq_coeff
+#print axioms LazebnikUstimenko.pairFails_of_fastPairFails
+#print axioms LazebnikUstimenko.thm9c_k28_no_mod3_unit_solution
+#print axioms LazebnikUstimenko.thm9c_k28_ring_obstruction
+#print axioms LazebnikUstimenko.thm9c_k28_int_dvd_three
+#print axioms LazebnikUstimenko.thm9c_variety_exponents
