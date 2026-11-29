@@ -327,7 +327,8 @@ theorem D2_exact_girth_orig_law {s k : ℕ} (hs : 3 ≤ s) (hk2 : 2 ≤ k)
 
 /-- **Remark following Proposition 13 of the companion paper**: refutation of the Lazebnik,
 Sun, and Wang (2017) / Lazebnik and Wang (2026) `2^{k-3} C_16` survey claim: for every `k ≥ 13`,
-`D(k, 2)` has girth at least `32` and contains no 16-cycle. -/
+`D(k, 2)` has girth at least `32` and contains no 16-cycle (as already follows from Cheng,
+Chen, and Tang 2014, Corollary 3, p. 34). -/
 theorem D2_girth_gt_16_of_ge_13 {k : ℕ} (hk : 13 ≤ k) :
     GirthAtLeast (DGraph k (ZMod 2)) 32 ∧ ¬ HasCycleOfLen (DGraph k (ZMod 2)) 16 := by
   sorry
@@ -468,7 +469,9 @@ criterion, and periodic rescaling)**: over any integral domain `R`, for `s ≥ 1
 nonzero tuple `ω` of length `4s + 6`, `D(4s + 1, R)` and `D(4s + 2, R)` have the same
 zero-edge circuits, characterized by twisted half-turn symmetry and
 `C A * M(g) 0 0 + C B * M(g) 1 1 = C (A * g.prod)`, and `(A, B)`-rescaling produces a
-strictly periodic circuit `(g̃, g̃)`. -/
+strictly periodic circuit `(g̃, g̃)`. The `s = 1` finite-field case (`k = 5, 6`, `q > 3`)
+independently covers Xu, Cheng, and Tang (2023, *Discrete Math.*, Theorems 2–3) combined with
+Xu, Cheng, and Tang (2023, *Finite Fields Appl.*, Theorem 1). -/
 theorem half_turn_law_and_rescale {R : Type*} [CommRing R] [IsDomain R] {s : ℕ} (hs : 1 ≤ s)
     {ω : List R} (hlen : ω.length = 4 * s + 6) (hnz : ∀ x ∈ ω, x ≠ 0) :
     (ZeroEdgeCircuit (4 * s + 1) ω ↔ ZeroEdgeCircuit (4 * s + 2) ω) ∧
@@ -634,8 +637,11 @@ theorem thm9c_k28_int_dvd_three (b : List ℤ) (hlen : b.length = 16)
     (3 : ℤ) ∣ b.prod := by
   sorry
 
-/-- **Theorem 9(c) of the companion paper (circuit-variety exponents)**: exact variable-minus-degree
-counts `χ_{4s} = (s + 1)(2 - s)` (`χ_{28} = -40`) and `χ_{4s+2} = 2 - s²`. -/
+/-- **Theorem 9(c) of the companion paper (arithmetic only)**: the closed-form evaluations
+`(2s + 2) - ∑_{r=1}^{s} 2r = (s + 1)(2 - s)`, `(2s + 3) - ∑_{j=0}^{s} (2j + 1) = 2 - s²`, and
+`8 · (-5) = -40`. That these are the variable-minus-degree exponents `χ_{4s}`, `χ_{4s+2}` of
+the `k = 4s` and `k = 4s + 2` continuant circuit systems is shown in the written proof, not in
+Lean. -/
 theorem thm9c_variety_exponents :
     (∀ s : ℕ, (2 * (s : ℤ) + 2) - ∑ r ∈ Finset.Icc 1 s, (2 * (r : ℤ)) = ((s : ℤ) + 1) * (2 - s)) ∧
     (∀ s : ℕ, (2 * (s : ℤ) + 3) - ∑ j ∈ Finset.range (s + 1), (2 * (j : ℤ) + 1) = 2 - (s : ℤ) ^ 2) ∧

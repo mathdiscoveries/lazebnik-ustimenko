@@ -1786,8 +1786,10 @@ theorem thm9c_k28_int_dvd_three (b : List ℤ) (hlen : b.length = 16)
   have h0 := thm9c_k28_ring_obstruction (Int.castRingHom (ZMod 3)) b hlen hsol
   exact (ZMod.intCast_zmod_eq_zero_iff_dvd b.prod 3).1 (by simpa using h0)
 
-/-- **Theorem 9(c), exact affine variable-minus-degree exponents `χ_{4s}` and `χ_{4s+2}`**,
-reaching `χ_{28} = -40`. -/
+/-- **Theorem 9(c) (arithmetic only)**: closed-form evaluations
+`(2s + 2) - ∑_{r=1}^{s} 2r = (s + 1)(2 - s)`, `(2s + 3) - ∑_{j=0}^{s} (2j + 1) = 2 - s²`, and
+`8 · (-5) = -40`. That these equal the affine variable-minus-degree exponents `χ_{4s}` and
+`χ_{4s+2}` of the continuant circuit systems is shown in the written proof, not in Lean. -/
 theorem thm9c_variety_exponents :
     (∀ s : ℕ, (2 * (s : ℤ) + 2) - ∑ r ∈ Finset.Icc 1 s, (2 * (r : ℤ)) = ((s : ℤ) + 1) * (2 - s)) ∧
     (∀ s : ℕ, (2 * (s : ℤ) + 3) - ∑ j ∈ Finset.range (s + 1), (2 * (j : ℤ) + 1) = 2 - (s : ℤ) ^ 2) ∧

@@ -20,7 +20,7 @@ Independently covers Pikuta (2008, Theorem 2.2) with Xu–Cheng–Tang (2023, Th
 - `D9_D10_exact_girth_14_of_admissible`, `D9_D10_exact_girth_14_infinite`, `card_admissible_exact`, `no_admissible_zmod3`, `walk14_D11_fails_closure`, `walk14_D11_orig_fails_closure`
 
 ### Theorem 7 — Twisted Half-Turn Law, Continuant Criterion, and Characteristic-2 Families
-- `half_turn_law_and_rescale` — bidirectional twisted half-turn law, `2 × 2` continuant matrix criterion, `D(4s + 1) ↔ D(4s + 2)` circuit equivalence, and periodic rescaling over every integral domain.
+- `half_turn_law_and_rescale` — bidirectional twisted half-turn law, `2 × 2` continuant matrix criterion, `D(4s + 1) ↔ D(4s + 2)` circuit equivalence, and periodic rescaling over every integral domain (its `s = 1`, `k = 5, 6` finite-field case independently covers Xu–Cheng–Tang 2023 *Discrete Math.* Theorems 2–3 with Xu–Cheng–Tang 2023 *Finite Fields Appl.* Theorem 1).
 - `thm7b_char2_families_dyadic`, `thm7b_char2_families_finite` — both doubly-infinite characteristic-2 families `g^(a,b)` and `g_iter^(a,b)` and all dyadic cascades `t ≥ 1`.
 
 ### Proposition 10 — Prime-Preserving `α = -1` Interleaving Lift
