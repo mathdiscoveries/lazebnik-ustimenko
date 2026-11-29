@@ -6,7 +6,7 @@ project:
   description: >-
     Lazebnik-Ustimenko graphs D(k, q) have girth at least k + 5 for odd k and
     k + 4 for even k. This Lean 4 + Mathlib formalization covers all 8 main
-    results of the companion paper (37 compared theorems). Seven are proved
+    results of the companion paper (38 compared theorems). Seven are proved
     unconditionally in pure-kernel Lean 4: the lower bound over integral
     domains (Theorem 5(a)); exact girth 14 for D(9, F) and D(10, F) over every
     field with |F| >= 4 (Theorem 5(b)); the twisted half-turn law and
@@ -28,7 +28,7 @@ project:
 
 classification:
   arxiv: ["math.CO"]
-  msc2020: ["05C38", "05C35", "05C25"]
+  msc2020: ["05C38", "05C35", "05E16", "11T06", "68V20"]
 
 sources:
   - title: "Cycles and Exact Girths in Lazebnik-Ustimenko Graphs"
@@ -334,7 +334,7 @@ status:
     plus the k >= 13 C_16 refutation). The 8th main result (Theorem 11(b), complete
     ternary table through k = 50) is proved and compared conditionally in
     R19_4_2_exact_table_from_bfs from its 5 atomic external exhaustive-search
-    lower bounds (R19_4_2_BFSLowerBounds). All 37 compared theorems in
+    lower bounds (R19_4_2_BFSLowerBounds). All 38 compared theorems in
     Challenge.lean / Solution.lean match byte-for-byte in pp.all with zero
     _private references.
   sorry_count: 0
@@ -366,13 +366,18 @@ automation:
 
 fidelity:
   divergences: >-
-    The companion manuscript (Draft 4, edition 2026-11-28-v4) counts 8 main
-    results. In this package, 7 of 8 main results (Theorems 5(a), 5(b), 7, 9,
-    11(a) and Propositions 10 and 13) are proved and compared unconditionally
-    inside pure-kernel Lean 4 + Mathlib (0 sorry, 0 native_decide, standard
-    axioms only), including formalizing Theorems 7 and 9 and Proposition 10
-    which were proved in writing in Draft 4. The 8th main result (Theorem
-    11(b), complete ternary D(k, 3) girth table for all k <= 50) is proved and
+    The companion manuscript (Draft 4, updated 2026-11-29) counts 8 main
+    results. In this package, 7 of 8 main results (Theorems 5(a), 5(b), 7, 9 in
+    its new content, 11(a) and Propositions 10 and 13) are proved and compared
+    unconditionally inside pure-kernel Lean 4 + Mathlib (0 sorry, 0
+    native_decide, standard axioms only), including formalizing Theorems 7 and
+    9 and Proposition 10 in full (signed alpha = -1 lift, general positive
+    interleaving lift over nontrivial commutative rings and characteristic-2
+    doubling, and 12 three-smooth consequences). Two parenthetical remarks in
+    Theorem 7(a) (the s = 0 boundary k = 2, n = 3 and edge-transitivity
+    reduction of arbitrary girth cycles to zero-edge-rooted ones) are left in
+    prose and not compared. The 8th main result (Theorem 11(b), complete
+    ternary D(k, 3) girth table for all k <= 50) is proved and compared
     compared in explicit conditional form (R19_4_2_exact_table_from_bfs): the 5
     non-tight lower bounds at k in {27, 33, 36, 40, 43} (obtained externally by
     exhaustive C BFS in the companion paper) are explicit hypotheses in
@@ -456,7 +461,9 @@ alignment:
     - name: "thm7b_char2_families_finite"
       informal: "Theorem 7(b): finite-field instantiation of both characteristic-2 families and all dyadic cascades t >= 1 for every finite field of char 2 with |F| >= 4."
     - name: "prop_8w_lift"
-      informal: "Proposition 10: alpha = -1 prime-preserving interleaving lift from any periodic (4w + 2)-circuit of D(4w - 2, R) to exact girth 8w + 4 in D(8w - 1, R) and D(8w, R) with entries in {+-1} union {+-g_j}."
+      informal: "Proposition 10: alpha = -1 prime-preserving interleaving lift from any periodic continuant witness g (tr M(g) = prod g_j; for w >= 2 equivalently a periodic (4w + 2)-circuit of D(4w - 2, R) by Theorem 7(a)) to exact girth 8w + 4 in D(8w - 1, R) and D(8w, R) with entries in {+-1} union {+-g_j}."
+    - name: "prop10_positive_interleave_lift"
+      informal: "Proposition 10 (positive interleaving lift): over any nontrivial commutative ring R, every zero-edge circuit of D(2s, R) (s >= 1) lifts via interleavePos to D(4s + 3, R), and when 2 = 0 and 2s = 4w also to D(8w + 4, R)."
     - name: "prop10_three_smooth_lifts"
       informal: "Proposition 10: 3-smooth lift corollary proving exact girths at 12 lifted dimensions k in {31, 32, 39, 40, 47, 48, 55, 56, 67, 83, 99, 115} over every integral domain with 2 != 0 and 3 != 0."
     - name: "thm9a_all_q_ge_4"

@@ -251,6 +251,12 @@ def scaleAlt {R : Type*} [CommRing R] (a b : R) : List R → List R
   | [x] => [a * x]
   | x :: y :: rest => (a * x) :: (b * y) :: scaleAlt a b rest
 
+/-- Proposition 10 positive interleaving lift: replaces each pair `(a, b)` by `(a, +1, b, -1)`. -/
+def interleavePos {R : Type*} [CommRing R] : List R → List R
+  | [] => []
+  | [a] => [a, 1]
+  | a :: b :: rest => a :: 1 :: b :: (-1) :: interleavePos rest
+
 /-- Proposition 10 signed interleaving lift (`α = -1` normalization):
 replaces odd 1-based `ω_m` by `(-ω_m, +1)` and even 1-based `ω_m` by `(+ω_m, -1)`. -/
 def interleaveLift {R : Type*} [CommRing R] : List R → List R
@@ -543,6 +549,17 @@ theorem prop_8w_lift {R : Type*} [CommRing R] [IsDomain R] {w : ℕ} (hw : 1 ≤
     (∀ x ∈ interleaveLift (g ++ g), x = 1 ∨ x = -1 ∨ (∃ y ∈ g, x = y ∨ x = -y)) ∧
     HasExactGirth (DGraph (8 * w - 1) R) (8 * w + 4) ∧
     HasExactGirth (DGraph (8 * w) R) (8 * w + 4) := by
+  sorry
+
+/-- **Proposition 10 of the companion paper (positive interleaving lift)**: over any
+nontrivial commutative ring `R`, for `s ≥ 1` every zero-edge circuit `ω` of `D(2s, R)`
+lifts via `interleavePos ω` to a zero-edge circuit of `D(4s + 3, R)`; when `(2 : R) = 0`
+and `2s = 4w`, also of `D(8w + 4, R)`. -/
+theorem prop10_positive_interleave_lift {R : Type*} [CommRing R] [Nontrivial R] :
+    (∀ {s : ℕ}, 1 ≤ s → ∀ {ω : List R}, ZeroEdgeCircuit (2 * s) ω →
+      ZeroEdgeCircuit (4 * s + 3) (interleavePos ω)) ∧
+    ((2 : R) = 0 → ∀ {w : ℕ}, 1 ≤ w → ∀ {ω : List R}, ZeroEdgeCircuit (4 * w) ω →
+      ZeroEdgeCircuit (8 * w + 4) (interleavePos ω)) := by
   sorry
 
 /-- **Proposition 10 of the companion paper (`3`-smooth lift corollary)**: over every integral

@@ -21,9 +21,9 @@ import LazebnikUstimenko
 /-!
 # Palomar Solution: Cycles and Exact Girths in Lazebnik–Ustimenko Graphs `D(k, q)`
 
-Discharges all 37 theorems in `Challenge.lean` (`LazebnikUstimenkoChallenge`)
+Discharges all 38 theorems in `Challenge.lean` (`LazebnikUstimenkoChallenge`)
 from `LazebnikUstimenko`, with zero `sorry`, zero `native_decide`, and standard
-axioms only (`propext`, `Quot.sound`, `Classical.choice`). Thirty-six theorems
+axioms only (`propext`, `Quot.sound`, `Classical.choice`). Thirty-seven theorems
 are proved unconditionally; `R19_4_2_exact_table_from_bfs` (Theorem 11(b)) is
 proved conditionally from its five atomic external-search lower-bound hypotheses
 in `R19_4_2_BFSLowerBounds`.
@@ -217,6 +217,11 @@ def scaleAlt {R : Type*} [CommRing R] (a b : R) : List R → List R
   | [x] => [a * x]
   | x :: y :: rest => (a * x) :: (b * y) :: scaleAlt a b rest
 
+def interleavePos {R : Type*} [CommRing R] : List R → List R
+  | [] => []
+  | [a] => [a, 1]
+  | a :: b :: rest => a :: 1 :: b :: (-1) :: interleavePos rest
+
 def interleaveLift {R : Type*} [CommRing R] : List R → List R
   | [] => []
   | [a] => [-a, 1]
@@ -330,6 +335,12 @@ private lemma scaleAlt_eq {R : Type*} [CommRing R] (a b : R) :
   | [] => rfl
   | [_] => rfl
   | x :: y :: rest => by rw [scaleAlt, LazebnikUstimenko.scaleAlt, scaleAlt_eq a b rest]
+
+private lemma interleavePos_eq {R : Type*} [CommRing R] :
+    ∀ w : List R, interleavePos w = LazebnikUstimenko.interleavePos w
+  | [] => rfl
+  | [_] => rfl
+  | a :: b :: rest => by rw [interleavePos, LazebnikUstimenko.interleavePos, interleavePos_eq rest]
 
 private lemma interleaveLift_eq {R : Type*} [CommRing R] :
     ∀ w : List R, interleaveLift w = LazebnikUstimenko.interleaveLift w
@@ -580,6 +591,19 @@ theorem prop_8w_lift {R : Type*} [CommRing R] [IsDomain R] {w : ℕ} (hw : 1 ≤
   rw [continuantMat_eq] at htr
   simp only [rho_eq, ZeroEdgeCircuit_eq, interleaveLift_eq, DGraph_eq]
   exact LazebnikUstimenko.prop_8w_lift hw hlen hnz htr
+
+theorem prop10_positive_interleave_lift {R : Type*} [CommRing R] [Nontrivial R] :
+    (∀ {s : ℕ}, 1 ≤ s → ∀ {ω : List R}, ZeroEdgeCircuit (2 * s) ω →
+      ZeroEdgeCircuit (4 * s + 3) (interleavePos ω)) ∧
+    ((2 : R) = 0 → ∀ {w : ℕ}, 1 ≤ w → ∀ {ω : List R}, ZeroEdgeCircuit (4 * w) ω →
+      ZeroEdgeCircuit (8 * w + 4) (interleavePos ω)) := by
+  refine ⟨fun {s} hs {ω} hc => ?_, fun h2 {w} hw {ω} hc => ?_⟩
+  · rw [ZeroEdgeCircuit_eq, interleavePos_eq]
+    rw [ZeroEdgeCircuit_eq] at hc
+    exact LazebnikUstimenko.zeroEdgeCircuit_interleavePos_4s_plus_3 hs hc
+  · rw [ZeroEdgeCircuit_eq, interleavePos_eq]
+    rw [ZeroEdgeCircuit_eq] at hc
+    exact LazebnikUstimenko.zeroEdgeCircuit_interleavePos_char2_8w_plus_4 h2 hw hc
 
 theorem prop10_three_smooth_lifts (R : Type*) [CommRing R] [IsDomain R]
     (h2 : (2 : R) ≠ 0) (h3 : (3 : R) ≠ 0) :

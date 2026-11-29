@@ -7,7 +7,7 @@ Lean 4 (`v4.35.0`) + Mathlib (`v4.35.0`) formalization (378 audited declarations
 Companion paper, interactive Proof Blueprint, and verification archive:
 <https://mathdiscoveries.org/results/lazebnik-ustimenko>
 
-## Compared Theorems (`Challenge.lean` / `Solution.lean`, 37 declarations)
+## Compared Theorems (`Challenge.lean` / `Solution.lean`, 38 declarations)
 
 ### Theorem 5(a) — Universal Lower Bound and Sign-Model Equivalence
 Independently proves the girth lower bound of Lazebnik and Ustimenko (*Discrete Appl. Math.* **60** (1995), 275–284, Theorem 3.3) over arbitrary integral domains by adapting the auxiliary-graph argument of Taranchuk (*Discrete Math.* **347** (2024), 113705):
@@ -23,8 +23,9 @@ Independently covers Pikuta (2008, Theorem 2.2) with Xu–Cheng–Tang (2023, Th
 - `half_turn_law_and_rescale` — bidirectional twisted half-turn law, `2 × 2` continuant matrix criterion, `D(4s + 1) ↔ D(4s + 2)` circuit equivalence, and periodic rescaling over every integral domain (its `s = 1`, `k = 5, 6` finite-field case independently covers Xu–Cheng–Tang 2023 *Discrete Math.* Theorems 2–3 with Xu–Cheng–Tang 2023 *Finite Fields Appl.* Theorem 1).
 - `thm7b_char2_families_dyadic`, `thm7b_char2_families_finite` — both doubly-infinite characteristic-2 families `g^(a,b)` and `g_iter^(a,b)` and all dyadic cascades `t ≥ 1`.
 
-### Proposition 10 — Prime-Preserving `α = -1` Interleaving Lift
+### Proposition 10 — Prime-Preserving `α = -1` Interleaving Lift and Positive Interleaving Lift
 - `prop_8w_lift` — lifts any periodic continuant witness `g` of `D(4w - 2, R)` to exact girth `8w + 4` in `D(8w - 1, R)` and `D(8w, R)` with entries in `{±1} ∪ {±g_j}`.
+- `prop10_positive_interleave_lift` — general positive interleaving lift (`interleavePos`): over every nontrivial commutative ring `R`, lifts any zero-edge circuit of `D(2s, R)` (`s ≥ 1`) to `D(4s + 3, R)`, and in characteristic `2` (`2s = 4w`) also to `D(8w + 4, R)`.
 - `prop10_three_smooth_lifts` — concrete `3`-smooth lift corollary at `k ∈ {31, 32, 39, 40, 47, 48, 55, 56, 67, 83, 99, 115}` for all integral domains with `2 ≠ 0, 3 ≠ 0` (independently covering `(55, 29), (56, 29), (83, 43)` of Zhang–Cheng–Tang–Xu 2026, Theorem 3).
 
 ### Theorem 9 — Conjecture 46 at 11 Dimensions `k ≤ 27`, Lifts Through `115`, `k = 17, 18`, and `k = 28`
