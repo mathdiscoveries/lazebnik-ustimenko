@@ -5,8 +5,8 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Exact Girths of Lazebnik-Ustimenko Graphs D(k, q): Girth 14 for All |F| >= 4, Independent Proof of the Binary Girth Law, and Ternary Girths",
-  "description": "Unconditional Lean 4 + Mathlib formalization (208 audited declarations, zero sorry, zero native_decide, standard axioms only) covering three families of exact girth theorems for the Lazebnik-Ustimenko algebraically defined bipartite graphs D(k, F), separating original results from an independent kernel proof of an earlier binary theorem: (1) Original result: exact girth D(9, F) = girth D(10, F) = 14 for every finite field F with |F| >= 4 in both the working (DS28 Section 6.1) and original minus-sign representations, closing characteristics 2 and 3 (q = 2^m >= 4 and q = 3^m >= 9, left open by Pikuta 2008), closing the empty DS28 Table 7 cells (9, 27), (10, 27), (9, 32), (10, 32), and proving at least two admissible cycle parameters exist whenever |F| >= 4; (2) Independent Lean 4 proof of the earlier complete binary girth law of Cheng, Chen, and Tang (2014) (quoted in Xu, Cheng, and Tang 2023, Example 1): girth D(k, 2) = 2^s for every s >= 3 and every k >= 2 with 2^(s-1) - 4 < k <= 2^s - 4 in both sign models, proved independently via an affine unipotent 4-step operator T4(p) = (I + N)p + b over ZMod 2, and applied (D2_girth_gt_16_of_ge_13) to prove girth D(k, 2) >= 32 with no 16-cycle for every k >= 13, refuting the conflicting printed claim D(k, 2) ~= 2^(k-3) C_16 (k >= 5) in Lazebnik-Sun-Wang (2017) and Lazebnik-Wang DS28 (2026); and (3) Original kernel-verified exact ternary girths D(k, 3) including k = 15, 16 (girth 20), k = 47, 48 (52), k = 55, 56 (60), k = 79, 80 (84), k = 99 (104), and k = 103, 104 (108), together with the unconditional tightening 56 <= girth D(52, 3) <= 60. Companion manuscript and verification archive: https://mathdiscoveries.org/results/lazebnik-ustimenko. Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof.",
+  "title": "Cycles and Exact Girths in Lazebnik-Ustimenko Graphs D(k, q): Lean 4 + Mathlib Formalization",
+  "description": "Lean 4 + Mathlib formalization (378 audited declarations across 7 modules, zero sorry, zero native_decide, standard axioms only) formalizing all 8 main results of Cycles and Exact Girths in Lazebnik-Ustimenko Graphs (Draft 4, 2026-11-28-v4), including independent proofs or adaptations of earlier results: 7 of 8 main results are proved and compared unconditionally in pure-kernel Lean 4 — Theorem 5(a) (universal girth lower bound over integral domains adapting Taranchuk 2024 and independently proving Lazebnik-Ustimenko 1995 Theorem 3.3, plus working/original sign-model isomorphism); Theorem 5(b) (exact girth 14 for D(9, F) and D(10, F) over every finite field with |F| >= 4 and every infinite field in both sign models, closing characteristics 2 and 3 and DS28 Table 7 blank cells, exact parameter census, F_3 sharpness, and D(11, F) non-closure); Theorem 7 (twisted half-turn law, 2x2 continuant criterion, and doubly-infinite characteristic-2 dyadic families); Theorem 9 (exact girths across k <= 27 with lifts through k = 115, k = 17, 18 outside q = 3^m with gcd(m, 30) = 1, and the k = 28 binary circuit, pure-kernel modulo-3 unit exhaustion, ring/integer divisibility obstruction, and variety exponents); Proposition 10 (alpha = -1 prime-preserving interleaving lift and 12 three-smooth lifts); Theorem 11(a) (all 27 exact ternary girths including independent proofs of earlier literature entries at k = 15, 16 and 103, 104, all 5 upper bounds, and 56 <= girth D(52, 3) <= 60); and Proposition 13 (independent Lean 4 proof of the Cheng-Chen-Tang 2014 binary girth law and refutation of the k >= 13 survey 16-cycle claim) — while the 8th (Theorem 11(b), complete ternary table through k = 50) is proved and compared conditionally from its 5 atomic external exhaustive-search lower bounds. Companion paper, verification archive, and prior-work search logs: https://mathdiscoveries.org/results/lazebnik-ustimenko. Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -28,12 +28,32 @@
       "resource_type": "other"
     },
     {
+      "identifier": "https://doi.org/10.1016/0166-218X(94)00058-L",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.disc.2023.113705",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
       "identifier": "https://doi.org/10.1016/j.disc.2014.07.004",
       "relation": "references",
       "resource_type": "publication-article"
     },
     {
+      "identifier": "https://doi.org/10.1016/j.disc.2016.03.018",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
       "identifier": "https://doi.org/10.1016/j.ffa.2023.102296",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.disc.2023.113500",
       "relation": "references",
       "resource_type": "publication-article"
     },
@@ -46,6 +66,16 @@
       "identifier": "https://doi.org/10.1006/jctb.1995.1033",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://admjournal.luguniv.edu.ua/index.php/adm/article/view/810",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2611.16470",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     },
     {
       "identifier": "https://doi.org/10.37236/14054",
