@@ -4,21 +4,21 @@ version: "v0.4"
 project:
   name: "Cycles and Exact Girths in Lazebnik-Ustimenko Graphs D(k, q)"
   description: >-
-    Unconditional Lean 4 + Mathlib formalization covering all 8 main results on
-    Lazebnik-Ustimenko graphs D(k, q) (378 audited declarations, 37 compared
-    theorems): 7 are proved unconditionally in pure-kernel Lean 4 — the
-    universal girth lower bound and sign-model isomorphism (Theorem 5(a)),
-    exact girth 14 for D(9, F) and D(10, F) over every field with |F| >= 4
-    (Theorem 5(b)), the twisted half-turn law, continuant criterion, and
-    characteristic-2 dyadic families (Theorem 7), exact girths across k <= 27
-    with lifts through k = 115, k = 17, 18 outside q = 3^m with gcd(m, 30) = 1,
-    and the k = 28 modulo-3 obstruction (Theorem 9), the prime-preserving
-    interleaving lift (Proposition 10), 27 exact ternary girths and
-    56 <= girth D(52, 3) <= 60 (Theorem 11(a)), and the binary girth law
-    (Proposition 13) — while Theorem 11(b) follows conditionally from 5
-    external search bounds. Generated and checked by AI research agents built
-    and directed by Tyler B. Hughes. No human mathematician has yet refereed
-    the proof. The companion paper and verification archive are available at
+    Lazebnik-Ustimenko graphs D(k, q) have girth at least k + 5 for odd k and
+    k + 4 for even k. This Lean 4 + Mathlib formalization covers all 8 main
+    results of the companion paper (37 compared theorems). Seven are proved
+    unconditionally in pure-kernel Lean 4: the lower bound over integral
+    domains (Theorem 5(a)); exact girth 14 for D(9, F) and D(10, F) over every
+    field with |F| >= 4 (Theorem 5(b)); the twisted half-turn law and
+    characteristic-2 families (Theorem 7); exact girths at eleven dimensions
+    k <= 27 with lifts through k = 115, k = 17, 18 outside q = 3^m with
+    gcd(m, 30) = 1, and the k = 28 modulo-3 obstruction (Theorem 9); the
+    interleaving lift (Proposition 10); 27 exact ternary girths (Theorem
+    11(a)); and the binary girth law (Proposition 13). Theorem 11(b) is proved
+    conditionally on 5 external search lower bounds. Generated and checked by
+    AI research agents built and directed by Tyler B. Hughes. No human
+    mathematician has yet refereed the proof. The companion paper and
+    verification archive are available at
     https://mathdiscoveries.org/results/lazebnik-ustimenko.
   authors:
     - "Tyler B. Hughes"
@@ -275,10 +275,11 @@ status:
     and infinite fields, exact parameter census, F_3 obstruction, and D(11, F)
     sharpness in both models; Theorem 7 twisted half-turn law, continuant
     criterion, and doubly-infinite characteristic-2 dyadic families; Theorem 9
-    exact girths across k <= 27 plus lifts through k = 115, k = 17, 18 outside
-    q = 3^m with gcd(m, 30) = 1, and the k = 28 binary circuit, pure-kernel
-    modulo-3 unit exhaustion, ring/integer divisibility obstruction, and
-    variety exponents; Proposition 10 prime-preserving alpha = -1 interleaving
+    exact girths at eleven dimensions k <= 27 (k = 11-14, 19-22, 25-27) plus
+    lifts through k = 115, k = 17, 18 outside q = 3^m with gcd(m, 30) = 1, and
+    the k = 28 binary circuit, pure-kernel modulo-3 unit exhaustion,
+    ring/integer divisibility obstruction, and the arithmetic of the
+    variety-exponent counts; Proposition 10 prime-preserving alpha = -1 interleaving
     lift and 12 three-smooth lifts; Theorem 11(a) all 27 exact ternary girths,
     all 5 upper bounds, and 56 <= girth D(52, 3) <= 60; and Proposition 13
     independent proof of the Cheng-Chen-Tang 2014 binary girth law plus the
@@ -331,7 +332,18 @@ fidelity:
     monotonicity steps are checked inside Lean's kernel. Theorem 5(c), outside
     the paper's count of 8 main results, remains in CascadeAndDk3.lean as
     conditional lifting bridges taking the cited lifting theorems as hypotheses
-    and is not listed in Challenge.lean.
+    and is not listed in Challenge.lean. Theorem 9 is compared in its new
+    content (thm9a_all_q_ge_4 and thm9a_infinite at the 21 dimensions listed,
+    thm9b_k17_k18_except_gcd_30, the thm9c_* statements, and prop_8w_lift). Its
+    aggregate conclusion that Conjecture 46 holds for all q >= 4 at 24 of the
+    26 dimensions 2 <= k <= 27 is not compared: k = 2..8 and k = 15, 16 rest on
+    cited prior results, and k = 23, 24 on Theorem 5(c), which remains
+    conditional. The dyadic cascades above 8w named in Theorem 9(a) are not
+    compared either. The F_3 values girth D(9, 3) = girth D(10, 3) = 18 quoted
+    in Theorem 5(b) are outside Lean, as the paper states. For
+    thm9c_variety_exponents, Lean proves only the closed-form integer
+    identities; their identification with the variable-minus-degree exponents of
+    the k = 4s and k = 4s + 2 continuant circuit varieties is by written proof.
 
 review:
   status: agent-reviewed
@@ -414,7 +426,7 @@ alignment:
     - name: "thm9c_k28_int_dvd_three"
       informal: "Theorem 9(c): integer divisibility obstruction: 3 divides b.prod for every integer length-16 antiperiodic k = 28 solution."
     - name: "thm9c_variety_exponents"
-      informal: "Theorem 9(c): exact affine circuit-variety variable-minus-degree exponents chi_{4s} = (s + 1)(2 - s) (chi_{28} = -40) and chi_{4s+2} = 2 - s^2."
+      informal: "Theorem 9(c) (arithmetic only): the closed-form evaluations (2s + 2) - sum_{r=1}^{s} 2r = (s + 1)(2 - s), (2s + 3) - sum_{j=0}^{s} (2j + 1) = 2 - s^2, and 8 * (-5) = -40. That these are the variable-minus-degree exponents of the k = 4s and k = 4s + 2 continuant systems is shown in the written proof, not in Lean."
     - name: "D3_exact_girths_remaining"
       informal: "Theorem 11(a): remaining 16 exact ternary girths at k = 2, 3, 7, 8, 13, 14, 19, 23, 24, 31, 32, 35, 49, 50, 51, 67, completing all 27/27 exact ternary girths."
     - name: "D3_upper_bounds_30_34_39_42"

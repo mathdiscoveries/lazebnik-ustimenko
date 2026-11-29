@@ -27,10 +27,10 @@ Independently covers Pikuta (2008, Theorem 2.2) with Xu–Cheng–Tang (2023, Th
 - `prop_8w_lift` — lifts any periodic continuant witness `g` of `D(4w - 2, R)` to exact girth `8w + 4` in `D(8w - 1, R)` and `D(8w, R)` with entries in `{±1} ∪ {±g_j}`.
 - `prop10_three_smooth_lifts` — concrete `3`-smooth lift corollary at `k ∈ {31, 32, 39, 40, 47, 48, 55, 56, 67, 83, 99, 115}` for all integral domains with `2 ≠ 0, 3 ≠ 0` (independently covering `(55, 29), (56, 29), (83, 43)` of Zhang–Cheng–Tang–Xu 2026, Theorem 3).
 
-### Theorem 9 — Conjecture 46 Across `k ≤ 27`, Lifts Through `115`, `k = 17, 18`, and `k = 28`
+### Theorem 9 — Conjecture 46 at 11 Dimensions `k ≤ 27`, Lifts Through `115`, `k = 17, 18`, and `k = 28`
 - `thm9a_all_q_ge_4`, `thm9a_infinite` — exact conjectured girths `g_k` at all 21 base and lifted dimensions `k ∈ {11, 12, 13, 14, 19, 20, 21, 22, 25, 26, 27, 31, 32, 43, 47, 48, 55, 56, 67, 99, 115}` for every finite field `|F| ≥ 4` and every infinite field.
 - `thm9b_k17_k18_except_gcd_30` — exact girth `22` for `D(17, F)` and `D(18, F)` for every finite field `|F| ≥ 4` except possibly `|F| = 3^m` with `gcd(m, 30) = 1`.
-- `thm9c_D28_binary`, `thm9c_k28_no_mod3_unit_solution`, `thm9c_k28_ring_obstruction`, `thm9c_k28_int_dvd_three`, `thm9c_variety_exponents` — binary `k = 28` circuit, pure-kernel `(ZMod 3ˣ)^16` exhaustion, ring-homomorphism and integer divisibility `3 ∣ b.prod` obstructions, and affine variety exponents (`χ_{28} = -40`).
+- `thm9c_D28_binary`, `thm9c_k28_no_mod3_unit_solution`, `thm9c_k28_ring_obstruction`, `thm9c_k28_int_dvd_three`, `thm9c_variety_exponents` — binary `k = 28` circuit, pure-kernel `(ZMod 3ˣ)^16` exhaustion, ring-homomorphism and integer divisibility `3 ∣ b.prod` obstructions, and the arithmetic of the variable-minus-degree counts (`χ_{28} = -40`; the identification with the circuit variety is by written proof).
 
 ### Theorem 11(a) & Conditional Theorem 11(b) — Ternary Girths `D(k, 3)`
 - `D3_exact_girths_highlights` — exact ternary girths at newly settled/sharpened dimensions `47, 48 (52)`, `55, 56 (60)`, `79, 80 (84)`, `99 (104)`, alongside independent proofs of earlier literature entries `15, 16 (20)` (DS28 Table 4 / Xu–Cheng–Tang 2023) and `103, 104 (108)` (Cheng–Chen–Tang 2016).
