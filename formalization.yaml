@@ -53,12 +53,14 @@ sources:
       (1995), the characteristic p > 3 D(9, q) case of Pikuta (2008), the
       D(10, q) dimension-pair equality (with Pikuta 2008 for p > 3),
       interleaving lemmas, and DS28 Table 4 attribution of D(15, 3) = D(16, 3)
-      = 20 in Xu, Cheng, and Tang (2023), the binary girth law of Cheng, Chen,
-      and Tang (2014), the D(103, 3) = D(104, 3) = 108 and 2 h p^s cases of
-      Cheng, Chen, and Tang (2016), and the (55, 29), (56, 29), (83, 43) cases
-      of Zhang, Cheng, Tang, and Xu (2026), all listed below. AI research
-      agents built and directed by Tyler B. Hughes generated and checked this
-      work. No human mathematician has yet refereed the proof.
+      = 20 in Xu, Cheng, and Tang (2023), the binary girth law (Theorem 3) and
+      2 p^s cases (Theorem 2) of Cheng, Chen, and Tang (2014), the 2 h p^s
+      cases of Cheng, Chen, and Tang (2016, Theorem 1, specializing to
+      D(7, 3) = D(8, 3) = 12, D(31, 3) = D(32, 3) = 36, and D(103, 3) =
+      D(104, 3) = 108), and the (55, 29), (56, 29), (83, 43) cases of Zhang,
+      Cheng, Tang, and Xu (2026), all listed below. AI research agents built
+      and directed by Tyler B. Hughes generated and checked this work. No
+      human mathematician has yet refereed the proof.
   - title: "Explicit construction of graphs with an arbitrary large girth and of large size"
     authors:
       - "Felix Lazebnik"
@@ -101,22 +103,36 @@ sources:
       - "Yuansheng Tang"
     id: "https://doi.org/10.1016/j.disc.2014.07.004"
     type: paper
-    location: "Discrete Math. 335 (2014), 25-34 (Zbl 1298.05227)"
+    location: "Discrete Math. 335 (2014), 25-34 (Zbl 1298.05227), Theorem 2 (p. 33), Theorem 3 (p. 34), and Corollaries 1-3 (pp. 32, 34)"
     relationship: independently-proves
     author_endorsement: not-contacted
     note: >-
-      Earlier published proof of the complete binary girth formula
-      girth D(k, 2) = 2^s for all dimensions k >= 2 (verified via zbMATH
-      1298.05227 and Xu-Cheng-Tang 2023 Example 1, which quotes the exact
-      formula for every dimension and credits this paper as [19]; journal PDF
-      behind ScienceDirect anti-bot gate, not yet read in full [to check]).
-      Theorems D2_exact_girth_law and D2_exact_girth_orig_law in this
-      repository prove the same binary girth law independently, formalizing
-      Proposition 13 of the companion paper (an affine unipotent 4-step
-      transition operator T4(p) = (I + N)p + b over ZMod 2 in both sign
-      models), not a translation of the 2014 proof; D2_girth_gt_16_of_ge_13
-      records the immediate corollary refuting the later survey C_16 erratum
-      for every k >= 13.
+      Full published 10-page journal PDF read in full (local reference cache
+      PR-0035). Section 2 (p. 26) defines the isomorphic graph Lambda_{k,q} ~=
+      D(k, q); Theorem 1 (p. 31) gives closed-form path coordinates via
+      continuant-type sums rho_s, and Corollary 1 (p. 32) re-proves the lower
+      bound g(Lambda_{k,q}) >= k + 4 for k >= 3. Theorem 3 (p. 34, eqs.
+      (71)-(72)) proves the complete binary girth law: for all k >= 2,
+      g(Lambda_{k,2}) = 2^(s+3) where s >= 0 satisfies 2^(s+2) - 3 <= k <=
+      2^(s+3) - 4 (equivalent under s' = s + 3 >= 3 to girth D(k, 2) = 2^s'
+      for 2^(s'-1) - 4 < k <= 2^s' - 4); Corollary 3 (p. 34) deduces that
+      Lambda_{k,2} decomposes into 2^(k-s-2) simple cycles of length 2^(s+3)
+      (already contradicting the later LSW 2017 / DS28 2026 2^(k-3) C_16 claim
+      for k >= 13). Theorem 2 (p. 33, eq. (68)) proves g(Lambda_{2 p^s - 4,
+      p^m}) = g(Lambda_{2 p^s - 5, p^m}) = 2 p^s for any prime p and positive
+      integers s, m with p^s > 3, covering the characteristic-p power cases
+      contained in D9_D10_exact_girth_14_all_q_ge_4 (p = 7, s = 1),
+      D3_exact_girths_remaining (p = 3, s = 2, 3 giving k = 13, 14 and
+      49, 50), thm9a_all_q_ge_4, thm9b_k17_k18_except_gcd_30 (p = 11, s = 1),
+      and thm9c_D28_binary (p = 2, s = 4); Section 4 (p. 32) also records
+      g(Lambda_{2,q}) = 6 (q >= 3) and g(Lambda_{3,q}) = 8 (all q). Theorems
+      D2_exact_girth_law and D2_exact_girth_orig_law in this repository prove
+      the Theorem 3 binary girth law independently, formalizing Proposition 13
+      of the companion paper via an affine unipotent 4-step transition
+      operator T4(p) = (I + N)p + b over ZMod 2 in both sign models (not a
+      translation of the 2014 binomial-coefficient proof);
+      D2_girth_gt_16_of_ge_13 records the immediate corollary refuting the
+      later survey C_16 erratum for every k >= 13.
   - title: "On the conjecture for the girth of the bipartite graph D(k, q)"
     authors:
       - "Xiaoyan Cheng"
@@ -124,17 +140,35 @@ sources:
       - "Yuansheng Tang"
     id: "https://doi.org/10.1016/j.disc.2016.03.018"
     type: paper
-    location: "Discrete Math. 339 (2016), 2384-2392 (Zbl 1338.05132)"
+    location: "Discrete Math. 339 (2016), 2384-2392 (Zbl 1338.05132), Theorem 1 (p. 2391, eq. (34))"
     relationship: independently-proves
     author_endorsement: not-contacted
     note: >-
-      Proves exact girths D(2 h p^s - 5, p^m) = D(2 h p^s - 4, p^m) = 2 h p^s
-      (verified via Zbl 1338.05132, Xu-Cheng-Tang 2023 Lemma 5 / Example 3 /
-      Table 1, and Lazebnik-Wang DS28 Theorem 52 / Table 4; journal PDF behind
-      ScienceDirect anti-bot gate, unread [to check]). In particular, this
-      already established girth D(103, 3) = girth D(104, 3) = 108 (independently
-      proved in D3_exact_girths_highlights) and the p = 7 / divisibility cases
-      of D(9, q) = D(10, q) = 14 (contained in D9_D10_exact_girth_14_all_q_ge_4).
+      Full published 9-page journal PDF read in full (local reference cache
+      PR-0036). Theorem 1 (p. 2391, eq. (34)) is the paper's sole theorem: for
+      any prime p and positive integers h, m, s with h | (p^m - 1) and
+      h p^s > 3, g(Lambda_{2 h p^s - 4, p^m}) = g(Lambda_{2 h p^s - 5, p^m}) =
+      2 h p^s (where Lambda_{k,q} ~= D(k, q), Section 3, p. 2387). Its proof
+      (p. 2391) proves the new h > 1, s > 0 regime via generalized binomial
+      coefficients theta(k, s) (Section 2, Lemmas 1-2) and geometric step
+      sequences u_l = v_l = b^(l-1) for b of order h in F_{p^m}^* (Lemma 4),
+      cites Cheng-Chen-Tang (2014, Theorem 2) for h = 1, and notes for s = 0
+      that g(Lambda_{2h-5, p^m}) = 2h is from Furedi et al. (1995) and
+      g(Lambda_{2h-4, p^m}) = 2h follows from that proof as well. The paper's
+      only explicit examples are Example 1 (p. 2391: p = 5, s = 1, h = 2,
+      girth 20 in Lambda_{16, 5^m}) and Example 2 (pp. 2391-2392: p = 5,
+      s = 1, h = 4, girth 40 in Lambda_{36, 5^m}); the specific case
+      D(103, 3) = D(104, 3) = 108 (h = 2, p = 3, s = 3, m = 1) is not
+      explicitly stated in the paper, but follows immediately as a
+      specialization of Theorem 1 (alongside D(7, 3) = D(8, 3) = 12 for s = 1
+      and D(31, 3) = D(32, 3) = 36 for s = 2, since h = 2 | 3^1 - 1). In this
+      repository, these specializations are independently proved in
+      D3_exact_girths_highlights (k = 103, 104) and D3_exact_girths_remaining
+      (k = 7, 8, 31, 32), while the even-dimension s = 0 remark for
+      7 | (q - 1) is contained in D9_D10_exact_girth_14_all_q_ge_4 and the
+      prime-power specializations g_k / 2 = h p^s with h | (p^m - 1) are
+      contained in thm9a_all_q_ge_4, thm9b_k17_k18_except_gcd_30, and
+      prop10_three_smooth_lifts.
   - title: "Girth of the algebraic bipartite graph D(k, q)"
     authors:
       - "Ming Xu"
@@ -282,8 +316,8 @@ status:
     variety-exponent counts; Proposition 10 prime-preserving alpha = -1 interleaving
     lift and 12 three-smooth lifts; Theorem 11(a) all 27 exact ternary girths,
     all 5 upper bounds, and 56 <= girth D(52, 3) <= 60; and Proposition 13
-    independent proof of the Cheng-Chen-Tang 2014 binary girth law plus the
-    k >= 13 C_16 refutation). The 8th main result (Theorem 11(b), complete
+    independent proof of the Cheng-Chen-Tang 2014 Theorem 3 binary girth law
+    plus the k >= 13 C_16 refutation). The 8th main result (Theorem 11(b), complete
     ternary table through k = 50) is proved and compared conditionally in
     R19_4_2_exact_table_from_bfs from its 5 atomic external exhaustive-search
     lower bounds (R19_4_2_BFSLowerBounds). All 37 compared theorems in
@@ -370,9 +404,9 @@ alignment:
     - name: "card_admissible_ge_two_of_card_ge_four"
       informal: "Theorem 5(b): every finite field F with |F| >= 4 has at least two admissible parameters c for the universal 14-cycle family."
     - name: "D2_exact_girth_law"
-      informal: "Proposition 13: independent Lean 4 proof (via affine unipotent 4-step operator) of the earlier complete binary girth law of Cheng, Chen, and Tang (2014): girth D(k, 2) = 2^s for s >= 3 and 2^(s-1) - 4 < k <= 2^s - 4."
+      informal: "Proposition 13: independent Lean 4 proof (via affine unipotent 4-step operator) of the earlier complete binary girth law of Cheng, Chen, and Tang (2014, Theorem 3): girth D(k, 2) = 2^s for s >= 3 and 2^(s-1) - 4 < k <= 2^s - 4."
     - name: "D2_exact_girth_orig_law"
-      informal: "Proposition 13: independent Lean 4 proof of the Cheng-Chen-Tang (2014) complete binary girth law in the original minus-sign representation DGraphOrig."
+      informal: "Proposition 13: independent Lean 4 proof of the Cheng-Chen-Tang (2014, Theorem 3) complete binary girth law in the original minus-sign representation DGraphOrig."
     - name: "D2_girth_gt_16_of_ge_13"
       informal: "Remark following Proposition 13: refutation of the LSW (2017) / DS28 (2026) 2^(k-3) C_16 survey claim: for every k >= 13, D(k, 2) has girth at least 32 and contains no 16-cycle."
     - name: "D3_exact_girths_highlights"

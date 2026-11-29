@@ -33,13 +33,13 @@ Independently covers Pikuta (2008, Theorem 2.2) with Xu–Cheng–Tang (2023, Th
 - `thm9c_D28_binary`, `thm9c_k28_no_mod3_unit_solution`, `thm9c_k28_ring_obstruction`, `thm9c_k28_int_dvd_three`, `thm9c_variety_exponents` — binary `k = 28` circuit, pure-kernel `(ZMod 3ˣ)^16` exhaustion, ring-homomorphism and integer divisibility `3 ∣ b.prod` obstructions, and the arithmetic of the variable-minus-degree counts (`χ_{28} = -40`; the identification with the circuit variety is by written proof).
 
 ### Theorem 11(a) & Conditional Theorem 11(b) — Ternary Girths `D(k, 3)`
-- `D3_exact_girths_highlights` — exact ternary girths at newly settled/sharpened dimensions `47, 48 (52)`, `55, 56 (60)`, `79, 80 (84)`, `99 (104)`, alongside independent proofs of earlier literature entries `15, 16 (20)` (DS28 Table 4 / Xu–Cheng–Tang 2023) and `103, 104 (108)` (Cheng–Chen–Tang 2016).
-- `D3_exact_girths_remaining` — remaining 16 exact ternary girths (`k = 2, 3, 7, 8, 13, 14, 19, 23, 24, 31, 32, 35, 49, 50, 51, 67`), completing all 27/27 exact ternary girths of Theorem 11(a).
+- `D3_exact_girths_highlights` — exact ternary girths at newly settled/sharpened dimensions `47, 48 (52)`, `55, 56 (60)`, `79, 80 (84)`, `99 (104)`, alongside independent proofs of earlier literature entries `15, 16 (20)` (DS28 Table 4 / Xu–Cheng–Tang 2023) and `103, 104 (108)` (specialization of Cheng–Chen–Tang 2016, Theorem 1).
+- `D3_exact_girths_remaining` — remaining 16 exact ternary girths (`k = 2, 3, 7, 8, 13, 14, 19, 23, 24, 31, 32, 35, 49, 50, 51, 67`, most previously tabulated or specializations of Cheng–Chen–Tang 2014 Theorem 2 and 2016 Theorem 1), completing all 27/27 exact ternary girths of Theorem 11(a).
 - `D3_upper_bounds_30_34_39_42`, `D3_k52_bounds_56_60` — kernel-checked ternary upper bounds at `k = 30, 34, 39, 42` and `56 ≤ girth D(52, 3) ≤ 60`.
 - `R19_4_2_exact_table_from_bfs` (**CONDITIONAL**) — Theorem 11(b): takes the 5 atomic external exhaustive-search lower bounds (`R19_4_2_BFSLowerBounds` at `k = 27, 33, 36, 40, 43`) as explicit hypotheses and derives exact girths for all 19 dimensions in `k ∈ {27..30, 33..34, 36..48}`.
 
-### Proposition 13 — Second Proof of the Binary Girth Law (Cheng, Chen, and Tang 2014)
-Originally proved by X. Cheng, W. Chen, and Y. Tang (*Discrete Math.* **335** (2014), 25–34, `doi:10.1016/j.disc.2014.07.004`, Zbl 1298.05227) and quoted in M. Xu, X. Cheng, and Y. Tang (*Finite Fields Appl.* **92** (2023), 102296, Example 1). Proved here independently via an affine unipotent 4-step operator `T4(p) = (I + N)p + b` over `ZMod 2`:
+### Proposition 13 — Second Proof of the Binary Girth Law (Cheng, Chen, and Tang 2014, Theorem 3)
+Originally proved by X. Cheng, W. Chen, and Y. Tang (*Discrete Math.* **335** (2014), 25–34, Theorem 3, `doi:10.1016/j.disc.2014.07.004`, Zbl 1298.05227) and quoted in M. Xu, X. Cheng, and Y. Tang (*Finite Fields Appl.* **92** (2023), 102296, Example 1). Proved here independently via an affine unipotent 4-step operator `T4(p) = (I + N)p + b` over `ZMod 2`:
 - `D2_exact_girth_law`, `D2_exact_girth_orig_law` — `girth D(k, 2) = 2^s` for `s ≥ 3` and `2^(s-1) - 4 < k ≤ 2^s - 4` in both sign models.
 - `D2_girth_gt_16_of_ge_13` — refutation of the `2^(k-3) C_16` survey claim (Lazebnik–Sun–Wang 2017; Lazebnik–Wang DS28 2026) for every `k ≥ 13`.
 
