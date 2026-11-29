@@ -368,25 +368,30 @@ fidelity:
   divergences: >-
     The companion manuscript (Draft 4, updated 2026-11-29) counts 8 main
     results. In this package, 7 of 8 main results (Theorems 5(a), 5(b), 7, 9 in
-    its new content, 11(a) and Propositions 10 and 13) are proved and compared
+    its new content, 11(a), and Propositions 10 and 13) are proved and compared
     unconditionally inside pure-kernel Lean 4 + Mathlib (0 sorry, 0
-    native_decide, standard axioms only), including formalizing Theorems 7 and
-    9 and Proposition 10 in full (signed alpha = -1 lift, general positive
+    native_decide, standard axioms only), covering Theorem 7, the new content
+    of Theorem 9, and Proposition 10 (signed alpha = -1 lift, general positive
     interleaving lift over nontrivial commutative rings and characteristic-2
-    doubling, and 12 three-smooth consequences). Two parenthetical remarks in
-    Theorem 7(a) (the s = 0 boundary k = 2, n = 3 and edge-transitivity
-    reduction of arbitrary girth cycles to zero-edge-rooted ones) are left in
-    prose and not compared. The 8th main result (Theorem 11(b), complete
-    ternary D(k, 3) girth table for all k <= 50) is proved and compared
-    compared in explicit conditional form (R19_4_2_exact_table_from_bfs): the 5
-    non-tight lower bounds at k in {27, 33, 36, 40, 43} (obtained externally by
-    exhaustive C BFS in the companion paper) are explicit hypotheses in
-    R19_4_2_BFSLowerBounds, while all upper-bound cycle witnesses and covering
-    monotonicity steps are checked inside Lean's kernel. Theorem 5(c), outside
-    the paper's count of 8 main results, remains in CascadeAndDk3.lean as
-    conditional lifting bridges taking the cited lifting theorems as hypotheses
-    and is not listed in Challenge.lean. Theorem 9 is compared in its new
-    content (thm9a_all_q_ge_4 and thm9a_infinite at the 21 dimensions listed,
+    doubling, and 12 three-smooth consequences). Minor prose remarks left
+    outside the comparison: in Theorem 7(a), the s = 0 boundary (k = 2, n = 3)
+    and edge-transitivity reduction of arbitrary girth cycles to
+    zero-edge-rooted ones; in Theorem 7(b), the boundary (a, b) = (1, 1) remark
+    (n = 3, k = 2); and in Proposition 10, prop_8w_lift takes the trace
+    identity tr M(g) = prod g_j directly rather than the paper's periodic
+    circuit hypothesis (equivalent for w >= 2 via the compared
+    half_turn_law_and_rescale, leaving a hypothesis gap only at w = 1). The 8th
+    main result (Theorem 11(b), complete ternary D(k, 3) girth table for all
+    k <= 50) is proved and compared in explicit conditional form
+    (R19_4_2_exact_table_from_bfs): the 5 non-tight lower bounds at k in
+    {27, 33, 36, 40, 43} (obtained externally by exhaustive C BFS in the
+    companion paper) are explicit hypotheses in R19_4_2_BFSLowerBounds, while
+    all upper-bound cycle witnesses and covering monotonicity steps are checked
+    inside Lean's kernel. Theorem 5(c), outside the paper's count of 8 main
+    results, remains in CascadeAndDk3.lean as conditional lifting bridges
+    taking the cited lifting theorems as hypotheses and is not listed in
+    Challenge.lean. Theorem 9 is compared in its new content (thm9a_all_q_ge_4
+    and thm9a_infinite at the 21 dimensions listed,
     thm9b_k17_k18_except_gcd_30, the thm9c_* statements, and prop_8w_lift). Its
     aggregate conclusion that Conjecture 46 holds for all q >= 4 at 24 of the
     26 dimensions 2 <= k <= 27 is not compared: k = 2..8 and k = 15, 16 rest on
