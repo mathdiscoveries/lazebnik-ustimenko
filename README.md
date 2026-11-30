@@ -53,4 +53,4 @@ lake env lean LazebnikUstimenko/Verify.lean
 
 ## Disclosure & License
 
-Generated and checked by AI research agents built and directed by **Tyler B. Hughes**. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline. Licensed under Apache-2.0.
+Generated and checked by AI research agents built and directed by **Tyler B. Hughes**. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review take place in the Palomar submission pipeline after this package is submitted. Licensed under Apache-2.0.

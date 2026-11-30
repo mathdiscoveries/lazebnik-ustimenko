@@ -453,8 +453,7 @@ review:
     Audited by AI review agents for statement fidelity and checked via
     LazebnikUstimenko/Verify.lean (378 audited declarations, zero sorry, zero
     native_decide, standard axioms propext, Quot.sound, Classical.choice only).
-    Independent kernel verification is recorded in Palomar's mechanical
-    verification report. No human mathematician has yet refereed the proof.
+    No human mathematician has yet refereed the proof.
 
 alignment:
   namespace: "LazebnikUstimenkoChallenge"
