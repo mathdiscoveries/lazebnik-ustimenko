@@ -22,7 +22,7 @@ public import Mathlib.SetTheory.Cardinal.Finite
 
 Self-contained Lean 4 + Mathlib statements (zero `by` tactic blocks inside any
 definition; zero `sorry` in `Solution`, zero `native_decide`, standard axioms
-only) comparing ALL 8 main results of the companion paper (Draft 4):
+only) comparing ALL 8 main results of the companion paper (version 4):
 7 unconditionally proved in pure-kernel Lean 4 (`Theorem 5(a)`, `Theorem 5(b)`,
 `Theorem 7`, `Theorem 9`, `Proposition 10`, `Theorem 11(a)`, `Proposition 13`),
 plus the 8th (`Theorem 11(b)`) in explicit conditional form from its 5 atomic

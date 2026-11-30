@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24490751.svg)](https://doi.org/10.5281/zenodo.24490751)
 
-Lean 4 (`v4.35.0`) + Mathlib (`v4.35.0`) formalization (378 audited declarations across 7 modules, zero `sorry`, zero `native_decide`, standard axioms `propext`, `Quot.sound`, `Classical.choice` only) covering all 8 main results of the companion paper (*Cycles and Exact Girths in Lazebnik–Ustimenko Graphs*, Draft 4): **7 of 8 main results are proved and compared unconditionally in pure-kernel Lean 4**, and **the 8th (`Theorem 11(b)`) is proved and compared conditionally** from its 5 atomic external exhaustive-search lower bounds.
+Lean 4 (`v4.35.0`) + Mathlib (`v4.35.0`) formalization (378 audited declarations across 7 modules, zero `sorry`, zero `native_decide`, standard axioms `propext`, `Quot.sound`, `Classical.choice` only) covering all 8 main results of the companion paper (*Cycles and Exact Girths in Lazebnik–Ustimenko Graphs*, version 4): **7 of 8 main results are proved and compared unconditionally in pure-kernel Lean 4**, and **the 8th (`Theorem 11(b)`) is proved and compared conditionally** from its 5 atomic external exhaustive-search lower bounds.
 
 Companion paper, interactive Proof Blueprint, and verification archive:
 <https://mathdiscoveries.org/results/lazebnik-ustimenko>

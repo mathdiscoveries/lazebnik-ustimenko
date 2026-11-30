@@ -40,7 +40,7 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      The companion paper (Draft 4, updated 2026-11-29). It states and proves
+      The companion paper (version 4, updated 2026-11-29). It states and proves
       in writing every compared statement of this package (including the
       integral-domain dyadic cascades of Theorem 7(b), the integral-domain
       3-smooth lifts of Proposition 10, and the infinite-field extension of
@@ -357,7 +357,7 @@ status:
   scope: >-
     Lean 4 + Mathlib formalization (378 audited declarations across 7 modules
     in LazebnikUstimenko, zero sorry, zero native_decide, standard axioms only)
-    covering all 8 main results of the companion manuscript (Draft 4): 7 of 8
+    covering all 8 main results of the companion manuscript (version 4): 7 of 8
     main results are proved and compared unconditionally in pure-kernel Lean 4
     (Theorem 5(a) universal lower bound and sign-model isomorphism; Theorem
     5(b) exact girth 14 for D(9, F) and D(10, F) over finite fields |F| >= 4
@@ -407,7 +407,7 @@ automation:
 
 fidelity:
   divergences: >-
-    The companion manuscript (Draft 4, updated 2026-11-29) counts 8 main
+    The companion manuscript (version 4, updated 2026-11-29) counts 8 main
     results. In this package, 7 of 8 main results (Theorems 5(a), 5(b), 7, 9 in
     its new content, 11(a), and Propositions 10 and 13) are proved and compared
     unconditionally inside pure-kernel Lean 4 + Mathlib (0 sorry, 0
