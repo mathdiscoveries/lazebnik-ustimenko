@@ -6,8 +6,7 @@ abstract: >-
   Lean 4 + Mathlib formalization of the companion paper "Cycles and Exact
   Girths in Lazebnik-Ustimenko Graphs" (7 of 8 main results unconditional,
   Theorem 11(b) conditional on 5 external search lower bounds). Generated and
-  checked by AI research agents built and directed by Tyler B. Hughes. No
-  human mathematician has yet refereed the proof.
+  checked by AI systems. No human mathematician has yet refereed the proof.
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."
